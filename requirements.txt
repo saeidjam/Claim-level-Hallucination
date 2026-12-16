@@ -1,0 +1,15 @@
+numpy>=1.26
+scipy>=1.11
+pandas>=2.1
+networkx>=3.2
+scikit-learn>=1.4
+statsmodels>=0.14
+matplotlib>=3.8
+pyyaml>=6.0
+tqdm>=4.66
+openai>=1.40
+rank-bm25>=0.2.2
+sentence-transformers>=3.0
+datasets>=2.19
+transformers>=4.44
+torch>=2.2

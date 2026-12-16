@@ -1,0 +1,12 @@
+results/
+cache/
+indexes/
+models/
+figures/
+figures_mock/
+data/triviaqa_500.jsonl
+*.tsv
+__pycache__/
+*.pyc
+.env
+.venv/
